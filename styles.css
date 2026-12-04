@@ -1,0 +1,249 @@
+:root {
+    color-scheme: light;
+
+    /* Colors */
+    --primary-color: #0d1b2a;
+    --secondary-color: #1b4965;
+    --accent-color: #ff7b00;
+
+    --background-color: #f4f6f8;
+    --surface-color: #ffffff;
+
+    --text-color: #333333;
+    --light-text: #ffffff;
+
+    --border-color: #d6d6d6;
+
+    /* Typography */
+    --font-main: Arial, Helvetica, sans-serif;
+
+    /* Layout */
+    --max-width: 1000px;
+
+    /* Spacing */
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 2rem;
+
+    /* Borders */
+    --border-radius: 10px;
+
+    font-family: var(--font-main);
+    line-height: 1.5;
+    color: var(--text-color);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+header {
+    background-color: var(--primary-color);
+    color: var(--light-text);
+    padding: var(--spacing-md);
+}
+
+header h1 {
+    text-align: center;
+    margin-bottom: var(--spacing-md);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+}
+
+nav a {
+    color: var(--light-text);
+    text-decoration: none;
+    padding: 0.75rem 1rem;
+    border-radius: var(--border-radius);
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: var(--secondary-color);
+}
+
+nav a:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
+main {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: var(--spacing-lg);
+}
+
+.hero {
+    background-color: var(--secondary-color);
+    color: var(--light-text);
+    text-align: center;
+    padding: 4rem 2rem;
+    border-radius: var(--border-radius);
+    margin-bottom: var(--spacing-lg);
+}
+
+.hero h2 {
+    margin-bottom: var(--spacing-md);
+    font-size: 2rem;
+}
+
+section,
+article {
+    background-color: var(--surface-color);
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+    border-radius: var(--border-radius);
+}
+
+section h2,
+article h3 {
+    margin-bottom: var(--spacing-md);
+    color: var(--primary-color);
+}
+
+section p,
+article p {
+    margin-bottom: var(--spacing-md);
+}
+
+ul {
+    margin-left: 1.5rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+figure {
+    margin-top: var(--spacing-md);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+    border-radius: var(--border-radius);
+}
+
+figcaption {
+    margin-top: 0.5rem;
+    text-align: center;
+    font-style: italic;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--surface-color);
+    margin-top: var(--spacing-md);
+}
+
+caption {
+    margin-bottom: var(--spacing-md);
+    font-weight: bold;
+}
+
+th,
+td {
+    border: 1px solid var(--border-color);
+    padding: 0.75rem;
+    text-align: left;
+}
+
+th {
+    background-color: var(--primary-color);
+    color: var(--light-text);
+}
+
+form {
+    background-color: var(--surface-color);
+    padding: var(--spacing-lg);
+    border-radius: var(--border-radius);
+}
+
+form div {
+    margin-bottom: var(--spacing-md);
+}
+
+label {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid var(--accent-color);
+}
+
+button {
+    background-color: var(--secondary-color);
+    color: var(--light-text);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: var(--primary-color);
+}
+
+button:focus-visible {
+    outline: 3px solid var(--accent-color);
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--light-text);
+    text-align: center;
+    padding: var(--spacing-md);
+    margin-top: var(--spacing-lg);
+}
+
+@media (max-width: 768px) {
+    main {
+        padding: var(--spacing-md);
+    }
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    .hero {
+        padding: 2rem 1rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none;
+        transition: none;
+        scroll-behavior: auto;
+    }
+}
