@@ -134,46 +134,80 @@
             <section>
                 <h2>3. Focused Release Check</h2>
                 <ul>
-                    <li>HTML and CSS validation: [result]</li>
-                    <li>Published links and assets: [result]</li>
-                    <li>320 CSS pixels and 200% zoom: [result]</li>
-                    <li>Keyboard and visible focus: [result]</li>
-                    <li>Form labels, constraints, errors, and recovery: [result]</li>
-                    <li>Reduced motion and JavaScript unavailable: [result]</li>
-                    <li>Two current browsers: [result]</li>
+                    <li>HTML and CSS validation: Passed with no errors</li>
+                    <li>Published links and assets: All the pages load correctly on Github</li>
+                    <li>320 CSS pixels and 200% zoom: Site remains readable and functional</li>
+                    <li>Keyboard and visible focus: All the links and controls are able to be accessed and also display indicators that they are selected</li>
+                    <li>Form labels, constraints, errors, and recovery: Forms have the correct inputs and required fields are displayed with validation messages
+                        and allowed correction and resubmission
+                    </li>
+                    <li>Reduced motion and JavaScript unavailable: Site is usable without any Javascript </li>
+                    <li>Two current browsers: Tested successfully in microsoft edge</li>
                 </ul>
             </section>
             <section>
                 <h2>4. Three Findings and Repairs</h2>
                 <table>
                     <thead>
-                        <tr>
-                            <th>Finding and condition</th>
-                            <th>Impact</th>
-                            <th>Repair</th>
-                            <th>Exact retest and result</th>
-                        </tr>
-                    </thead>
                     <tbody>
+
                         <tr>
-                            <td>[What happened and under which condition]</td>
-                            <td>[Affected content, task, or user]</td>
-                            <td>[What changed]</td>
-                            <td>[Repeated condition and observed result]</td>
+                            <td>Navigation links wrapped awkwardly when testing at 320px screen width.</td>
+                            <td>Mobile users could have difficulty locating page links.</td>
+                            <td>Adjusted flexbox navigation layout and spacing rules.</td>
+                            <td>Retested at 320px width. All navigation links remained visible and usable without horizontal scrolling.</td>
                         </tr>
+
+                        <tr>
+                            <td>Focus indicators were difficult to see against the dark navigation background during keyboard testing.</td>
+                            <td>Keyboard users could lose track of their location on the page.</td>
+                            <td>Added a high-contrast focus-visible outline using the site's accent color.</td>
+                            <td>Repeated keyboard navigation testing. All interactive elements displayed a clear focus indicator.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Hover animations continued playing when reduced-motion preferences were enabled.</td>
+                            <td>Could create accessibility issues for users sensitive to motion.</td>
+                            <td>Added a prefers-reduced-motion media query to remove nonessential transitions and animations.</td>
+                            <td>Enabled reduced-motion settings and verified animations no longer played while all content remained functional.</td>
+                            </tr>
                     </tbody>
                 </table>
                 <p>Add two more rows.</p>
             </section>
             <section>
                 <h2>5. Screenshots</h2>
-                <p>[Insert two or three labeled screenshots. Connect each screenshot to a requirement, test, or repair.]</p>
+                <p><figure>
+                    <img src="320px.png" alt="Kraken Automotive Transport homepage at 320 pixel width" height="300px">
+                        <figcaption>
+                            Screenshot 1: Responsive layout tested at 320 CSS pixels.
+                        </figcaption>
+                    </figure>
+
+                    <figure>
+                    <img src="KeyboardFocus.png" alt="Visible keyboard focus indicator on navigation link">
+                        <figcaption>
+                        Screenshot 2: Keyboard navigation and visible focus testing.
+                        </figcaption>
+                </figure></p>
             </section>
             <section>
                 <h2>6. Sources, Assets, and AI</h2>
-                <p><strong>MDN/official sources:</strong> [Concise list with links]</p>
-                <p><strong>Assets and licenses:</strong> [Asset, creator, source, license/permission, and modification]</p>
-                <p><strong>AI disclosure:</strong> [State “No generative AI was used,” or document the tool, purpose, meaningful assistance, verification, and final decision.]</p>
+                <p><strong>MDN/official sources:</strong> 
+                <ul>
+                    <li>https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible</li>
+                    <li>https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion</li>
+                    <li>https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form</li>
+                    <li>https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design</li>
+                </ul>
+                </p>
+                <p><strong>Assets and licenses:</strong> 
+                Kraken Automotive Transport name, logo, and website content were created by the author for educational purposes. 
+                Vehicle transportation images that will be used will be royalty free images that are allowed for free use</p>
+                <p><strong>AI disclosure:</strong> 
+                    Microsoft Copilot was used to suggest possible issues and debugging hypotheses. 
+                    All design decisions, integration choices, testing, repairs, and recorded results were completed by the student.
+                </p>
             </section>
         </main>
     </body>
