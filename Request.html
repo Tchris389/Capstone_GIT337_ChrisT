@@ -9,6 +9,10 @@
 </head>
 <body>
 
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
 <header>
     <h1>Kraken Automotive Transport</h1>
 
@@ -40,12 +44,15 @@ K
 </svg>
 </header>
 
-<main>
+<main id="main-content">
 
 <h2>Request a Quote</h2>
-<p>
-    All fields marked are must be completed before being submitted. If a error message appears, correct the field an resubmit the form.
-</p>
+    <p id="form-help">
+        All fields are required. If an error occurs,
+        correct the highlighted field and resubmit.
+    </p>
+
+<form aria-describedby="form-help">
 <form>
 
     <div>

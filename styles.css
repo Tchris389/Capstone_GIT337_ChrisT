@@ -91,19 +91,14 @@ main {
 }
 
 .hero {
+    position: relative;
+    overflow: hidden;
     background-color: var(--secondary-color);
     color: var(--light-text);
     text-align: center;
     padding: 4rem 2rem;
+    margin-bottom: var(--spacing-lg);
     border-radius: var(--border-radius);
-    margin-bottom: var(--spacing-lg);
-}
-.hero {
-    background-color: var(--secondary-color);
-    color: var(--light-text);
-    text-align: center;
-    padding: 4rem 2rem;
-    margin-bottom: var(--spacing-lg);
 
     clip-path: polygon(
         0 0,
@@ -116,6 +111,19 @@ main {
 .hero h2 {
     margin-bottom: var(--spacing-md);
     font-size: 2rem;
+}
+.hero::before {
+ content:"";
+ position:absolute;
+ inset:0;
+ background:rgba(0,0,0,.2);
+ z-index:0;
+}
+
+.hero h2,
+.hero p {
+ position:relative;
+ z-index:1;
 }
 
 section,
@@ -244,6 +252,19 @@ footer {
 a[aria-current="page"] {
     background-color: var(--secondary-color);
     font-weight: bold;
+}
+.skip-link {
+ position:absolute;
+ left:-9999px;
+}
+
+.skip-link:focus {
+ left:1rem;
+ top:1rem;
+ background:white;
+ color:black;
+ padding:.5rem;
+ z-index:1000;
 }
 
 @media (max-width: 768px) {
